@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 27654,
+    "ip": "croclatessmp.aternos.me",
+    "port": 45850,
     "version": "1.21.1",
     "try-creative": false
   },
@@ -32,7 +32,7 @@
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
-        "Subscribe to Perzaan Gaming!",
+        "BOT:Killing me will ban you!",
         "I like to play Minecraft!"
       ]
     },
